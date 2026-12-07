@@ -77,4 +77,4 @@ Photos are processed locally and are not sent anywhere. Nothing is saved between
 
 ## Credits
 
-Inspired by the idea of vintage photobooth sites such as mysketchbooth.com . This is an independent project and shares no code or branding with it.
+Inspired by the idea of vintage photobooth sites such as mysketchbooth.com and lensbooth.app . This is an independent project and shares no code or branding with it.
